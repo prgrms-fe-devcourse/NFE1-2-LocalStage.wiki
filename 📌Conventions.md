@@ -53,3 +53,9 @@
 - **Docs**: 문서 수정
 - **Refactor**: 코드 리펙토링
 - **Chore**: 빌드 업무 수정, 패키지 매니저 수정
+
+## 03 브랜치 네이밍 컨벤션
+```
+[이슈 번호]-feature/기능   ex) 3-feature/some-feature
+[이슈 번호]-bug/기능   ex) 15-bug/some-error
+```
