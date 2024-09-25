@@ -2,6 +2,7 @@
 
 - **컴포넌트 선언 방식**
   - `export default function () {}` 사용
+  - prefix "rfc", "rfcn" 사용 적극 추천
 
 - **상수 변수 선언**
   - 상수 변수는 대문자 스네이크 케이스로 선언 (예: `GENRES`, `MAX_HEIGHT`)
