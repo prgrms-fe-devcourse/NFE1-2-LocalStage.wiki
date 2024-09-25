@@ -46,6 +46,13 @@
   ```javascript
   import * as S from './styles';
 
+- **props 컨벤션**
+
+  구조 분해 할당 사용
+  ```ts
+  export const Poster = ({ src, width = 235, height = 330 }: PosterProps) => {...}
+
+
 ## 02 커밋 컨벤션
 
 - **Feat**: 새로운 기능 추가
