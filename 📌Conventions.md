@@ -1,7 +1,7 @@
 ## 01 코드 컨벤션
 
 - **컴포넌트 선언 방식**
-  - `export default function () {}` 사용
+  - `export const Component = () => {}` 사용
   - prefix "rfc", "rfcn" 사용 적극 추천 [🧩Snippets](https://github.com/prgrms-fe-devcourse/NFE1-2-LocalStage/wiki/%F0%9F%A7%A9Snippets)
 
 - **상수 변수 선언**
