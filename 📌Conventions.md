@@ -41,7 +41,7 @@
 - **폴더 네이밍**  
   폴더는 기본적으로 카멜 케이스 사용하며, 컴포넌트 폴더일 경우에만 파스칼 케이스 사용
 
-- **Styled-components CSS import 컨벤션**  
+- **styled-components CSS import 컨벤션**  
   스타일드 컴포넌트 사용할 때, 스타일 별도의 파일로 분리하고 객체로 가져오는 방식 사용 예 들어, 스타일 파일 `styles.js`로 만들고 다음과 같이 가져온다:
   ```javascript
   import * as S from './styles';
@@ -51,6 +51,13 @@
   구조 분해 할당 사용
   ```ts
   export const Poster = ({ src, width = 235, height = 330 }: PosterProps) => {...}
+
+- **styled-components props 컨벤션**
+  ```ts 
+  export const Poster = styled.img<{ width: number, height: number}>``
+  ```
+
+
 
 
 ## 02 커밋 컨벤션
