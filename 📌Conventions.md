@@ -53,10 +53,16 @@
   ```ts
   export const Poster = ({ src, width = 235, height = 330 }: PosterProps) => {...}
 
-- **styled-components props 컨벤션**
+- **styled-components props 타입 정의 컨벤션**
   ```ts 
   export const Poster = styled.img<{ width: number, height: number}>``
   ```
+-   **styled-components props 받아올 때 컨벤션**
+  ```ts
+  font-size: ${({ isSearch }) => (isSearch ? '15px' : '25px')};
+  color: ${({ theme, isRangking }) => (isRangking ? theme.colors.primary : theme.colors.black)};
+  ```
+
 
 
 
