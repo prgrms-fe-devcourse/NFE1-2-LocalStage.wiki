@@ -19,7 +19,9 @@
   }
 
 - **배열 네이밍**  
-  배열은 복수형으로 `datas` 사용
+  1. 배열은 복수형으로 `dataList` 사용
+  2. 어떤 배열인지 구체적으로 네이밍 하기
+  ex) performList, menuList
 
 - **이벤트 핸들러 네이밍**  
   이벤트 핸들러는 `onClick`, `onChange`와 같이 네이밍
