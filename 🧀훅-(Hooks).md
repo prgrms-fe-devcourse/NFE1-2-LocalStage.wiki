@@ -38,30 +38,30 @@ const { data, isLoading } = useFetch(url);
 이 커스텀 훅을 사용하면 간편하게 XML 데이터를 가져와 JSON으로 변환할 수 있으며, 로딩 상태도 쉽게 관리할 수 있습니다.
 
 
-# usePerformanceList
-`usePerformanceList`는 공연 목록을 가져오는 React 커스텀 훅입니다. 주어진 요청 매개변수를 기반으로 API URL을 생성하고, `useFetch` 훅을 사용하여 데이터를 가져옵니다.
+# usePList
+`usePList`는 공연 목록을 가져오는 React 커스텀 훅입니다. 주어진 요청 매개변수를 기반으로 API URL을 생성하고, `useFetch` 훅을 사용하여 데이터를 가져옵니다.
 
 ## 사용법
 ```js
-const { data, isLoading } = usePerformanceList(params);
+const { data, isLoading } = usePList(params);
 ```
-- `params`: 공연 목록을 가져오기 위한 요청 매개변수를 `PerformanceListRequestType` 타입으로 전달합니다.
-- `data`: 가져온 공연 목록 데이터를 `PerformanceListResponseType` 타입으로 반환합니다.
+- `params`: 공연 목록을 가져오기 위한 요청 매개변수를 `PListRequestType` 타입으로 전달합니다.
+- `data`: 가져온 공연 목록 데이터를 `PListResponseType` 타입으로 반환합니다.
 - `isLoading`: 데이터 로딩 중인 경우 `true`, 로딩이 완료되면 `false`를 반환합니다.
 
 ## 구현 세부 사항
 
 - `getApiUrl` 유틸리티 함수를 사용하여 요청 매개변수를 기반으로 API URL을 생성합니다.
   - `'pblprfr'`는 공연 목록 API의 엔드포인트를 나타내는 문자열입니다.
-  - `params`는 `PerformanceListRequestType` 타입의 요청 매개변수입니다.
+  - `params`는 `PListRequestType` 타입의 요청 매개변수입니다.
 - `useFetch` 커스텀 훅을 사용하여 생성된 URL에서 데이터를 가져옵니다.
-  - 제네릭 타입 `PerformanceListResponseType`을 사용하여 반환되는 데이터의 타입을 명시합니다.
+  - 제네릭 타입 `PListResponseType`을 사용하여 반환되는 데이터의 타입을 명시합니다.
 - `data`와 `isLoading`을 객체로 반환하여 컴포넌트에서 사용할 수 있도록 합니다.
 
 ## 타입 정의
 
-- `PerformanceListRequestType`: 공연 목록 요청에 필요한 매개변수의 타입을 정의합니다.
-- `PerformanceListResponseType`: 공연 목록 응답 데이터의 타입을 정의합니다.
+- `PListRequestType`: 공연 목록 요청에 필요한 매개변수의 타입을 정의합니다.
+- `PListResponseType`: 공연 목록 응답 데이터의 타입을 정의합니다.
 
 ## 의존성
 
@@ -70,7 +70,7 @@ const { data, isLoading } = usePerformanceList(params);
 
 ## 반환 값
 
-- `data`: 가져온 공연 목록 데이터를 `PerformanceListResponseType` 타입으로 반환합니다.
+- `data`: 가져온 공연 목록 데이터를 `PListResponseType` 타입으로 반환합니다.
 - `isLoading`: 데이터 로딩 중인 경우 `true`, 로딩이 완료되면 `false`를 반환합니다.
 
 이 커스텀 훅을 사용하면 주어진 요청 매개변수를 기반으로 공연 목록을 간편하게 가져올 수 있으며, 로딩 상태도 쉽게 관리할 수 있습니다.
