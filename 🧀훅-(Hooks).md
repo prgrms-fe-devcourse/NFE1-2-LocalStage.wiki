@@ -191,43 +191,44 @@ const { data, isLoading } = usePDetail(params);
 
 ## 의존성
 
-1. *useFetch*: XML 데이터를 JSON 으로 변환하는 커스텀훅  
-2. *getApiUrl*: 요청 매개변수를 기반으로 API Url 을 생성하는 유틸리티 함수  
+1. *useFetch*: XML 데이터를 JSON으로 변환하는 커스텀 훅  
+2. *getApiUrl*: 요청 매개변수를 기반으로 API Url을 생성하는 유틸리티 함수  
 
 ## 반환값 
 
 1. *data*: 공연상세정보(`PDetailResponseType`)  
-2. *isLoaidng*: 데이터가 로딩중이면 true , 완료되면 false 를 반화함 
+2. *isLoaidng*: 데이터가 로딩중이면 true, 완료되면 false 를 반환함 
 
 # usePStatistics
-*usePStatistics* 는 공연별 통계정보를 조회하는 React 커스텀훅 입니다 . 주어진요청매개변수를 기반으로 Api Url을 생성하고 , 이를 통해 통계 정보를가져옵니다 .
+*usePStatistics* 는 공연별 통계정보를 조회하는 React 커스텀훅 입니다. 주어진요청매개변수를 기반으로 Api Url을 생성하고, 이를 통해 통계 정보를 가져옵니다.
 
 ### 사용법  
 ```js
 const { data, isLoading } = usePStatistics(params);
 ```
-1 . *params* :공연별통계조회 에필요한요청매개변수 를전달 합니다 ( *PStatisticsRequestType* ) .   
-2 . *data* :통계정보 를반환 합니다 ( *PStatisticsResponseType* ) .   
-3 . *isLoaidng* :데이터 가로 딩중 이면 true , 완료 되면 false 를반환 합니다 .   
+1 . *params* : 공연별 통계 조회에 필요한요청매개변수 를전달 합니다 ( *PStatisticsRequestType* ) .   
+2 . *data* : 통계정보를 반환 합니다 ( *PStatisticsResponseType* ) .   
+3 . *isLoaidng* : 데이터가 로딩중 이면 true, 완료되면 false를 반환 합니다 .   
 
-### 구현세부사항 
+### 구현 세부사항
 
-1 . *API Url생성* :    
-    a . *getApiUrl* 함수 로 Api Url생성 ( 'pblprfr')    
-    b . *params* 는요청매개 변수 로사용 됩니다 ( *PStatisticsRequesttype*)   
+1. **API Url 생성**:
+   - **getApiUrl** 함수로 Api Url 생성 ('pblprfr')
+   - **params**는 요청 매개변수로 사용됩니다 (**PStatisticsRequestType**)
 
-2 . *데이터 Fetching*    
-    a . *useFetch* 훅 으로 Url 에서데이터 가저 오기    
-    b . 제네릭타입 *pstatisticsresponsetype명시*   
+2. **데이터 Fetching**
+   - **useFetch** 훅으로 Url에서 데이터 가져오기
+   - 제네릭 타입 **PStatisticsResponseType** 명시
 
-### 의존성 
+### 의존성
 
-1 . *useFetch*: XML 데이터를 JSON 으로 변환 하는 커스텀훅   
-2 . *getapiurl*:요청매 개 변수 를기반 으로 Api Url 을생 성하 는유 틸리 티함수   
+1. **useFetch**: XML 데이터를 JSON으로 변환하는 커스텀 훅
+2. **getApiUrl**: 요청 매개변수를 기반으로 Api Url을 생성하는 유틸리티 함수
 
-### 반환값  
+### 반환값
 
-1 . *da ta*:통계정보 ( *pstatisticsresponsetype*)   
-2 . *isl oaidng*:데이터 가로 딩중 이면 true , 완 료되 면 false 를반 화함   
+1. **data**: 통계 정보 (**PStatisticsResponseType**)
+2. **isLoading**: 데이터가 로딩 중이면 true, 완료되면 false를 반환함
 
-이모 든커 스 텀훅 은특정한유 형 의데이터 를쉽게조회 할수있 도록 설계 되어있 으며 , 각자의역 할 에맞게다양 한형태 의정보 들 을제 공합 니다 .
+이 모든 커스텀 훅은 특정한 유형의 데이터를 쉽게 조회할 수 있도록 설계되어 있으며, 각자의 역할에 맞게 다양한 형태의 정보들을 제공합니다.
+
