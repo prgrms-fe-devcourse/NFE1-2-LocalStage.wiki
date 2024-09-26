@@ -7,3 +7,13 @@
 - regular은 속이 빔 & solid는 내부가 꽉 참
 
 
+## FontAwesome 아이콘 styled-components로 받아와 사용하기
+```ts
+export const StyledFontAwesomeIcon = styled(FontAwesomeIcon)<{ isRangked?: boolean; isSearch?: boolean }>`
+  cursor: pointer;
+  ...
+`;
+```
+```tsx
+return <S.StyledFontAwesomeIcon icon={faUser} />
+```
