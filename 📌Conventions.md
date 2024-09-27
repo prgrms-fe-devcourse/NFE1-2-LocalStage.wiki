@@ -1,8 +1,15 @@
 ## 01 코드 컨벤션
 
-- **컴포넌트 선언 방식**
-  - `export const Component = () => {}` 사용
-  - prefix "rfc", "rfcn" 사용 적극 추천 [🧩Snippets](https://github.com/prgrms-fe-devcourse/NFE1-2-LocalStage/wiki/%F0%9F%A7%A9Snippets)
+- **함수 내보내기(Exporting Functions)**
+  ```js
+  // 컴포넌트
+  export const Component = () => {};
+  // 단일 함수
+  export default function () {}
+  // 여러 개의 함수나 변수, 상수를 내보내는 경우
+  export const functionName = () => {};
+  export const variable = 1;
+  ```
 
 - **상수 변수 선언**
   - 상수 변수는 대문자 스네이크 케이스로 선언 (예: `GENRES`, `MAX_HEIGHT`)
