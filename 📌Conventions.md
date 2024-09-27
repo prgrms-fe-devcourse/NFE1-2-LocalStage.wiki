@@ -63,13 +63,16 @@
   export const Poster = ({ src, width = 235, height = 330 }: PosterProps) => {...}
 
 - **styled-components props 타입 정의 컨벤션**
+  styled-components props를 넘길 때에는 $를 접두사로 꼭 붙여주세요! 
+
+  [👀Styled-Component : $prefix](https://velog.io/@cmk0905/Styled-Component-prefix)
   ```ts 
-  export const Poster = styled.img<{ width: number, height: number}>``
+  export const Poster = styled.img<{ $width: number, $height: number}>``
   ```
 -   **styled-components props 받아올 때 컨벤션**
   ```ts
-  font-size: ${({ isSearch }) => (isSearch ? '15px' : '25px')};
-  color: ${({ theme, isRangking }) => (isRangking ? theme.colors.primary : theme.colors.black)};
+  font-size: ${({ $isSearch }) => ($isSearch ? '15px' : '25px')};
+  color: ${({ theme, $isRangking }) => ($isRangking ? theme.colors.primary : theme.colors.black)};
   ```
 - 배열 타입 대괄호로 표기하기 ex) `string[]`
 
