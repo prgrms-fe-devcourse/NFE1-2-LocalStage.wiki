@@ -71,8 +71,7 @@
   font-size: ${({ isSearch }) => (isSearch ? '15px' : '25px')};
   color: ${({ theme, isRangking }) => (isRangking ? theme.colors.primary : theme.colors.black)};
   ```
-
-
+- 배열 타입 대괄호로 표기하기 ex) `string[]`
 
 
 
