@@ -19,11 +19,11 @@
 
 - **프로퍼티 네이밍**
   - 프로퍼티는 카멜 케이스 사용
-  ```tsx
-  type User = {
-    userName: string
-    userAge: number
-  }
+    ```tsx
+    type User = {
+      userName: string
+      userAge: number
+    }
 
 - **배열 네이밍**  
   1. 배열은 복수형으로 `dataList` 사용
