@@ -19,6 +19,7 @@
 
 - **프로퍼티 네이밍**
   - 프로퍼티는 카멜 케이스 사용
+
     ```tsx
     type User = {
       userName: string
