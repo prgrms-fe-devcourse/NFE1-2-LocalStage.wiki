@@ -35,4 +35,9 @@ API 관련 소스는 [🧀훅 (Hooks)](https://github.com/prgrms-fe-devcourse/NF
 위의 규칙을 잘 따르면서 필요에 따라 유연하게 예외 사항을 두는 것이 좋다. 이를 통해 일관되고 예측 가능한 데이터 흐름을 유지하고, 컴포넌트의 재사용성과 테스트 용이성을 높일 수 있다.
 
 
+## 📜openAPI
+1. [공연예술통합전산망OpenAPI개발가이드.pdf](https://www.kopis.or.kr/upload/openApi/%EA%B3%B5%EC%97%B0%EC%98%88%EC%88%A0%ED%86%B5%ED%95%A9%EC%A0%84%EC%82%B0%EB%A7%9DOpenAPI%EA%B0%9C%EB%B0%9C%EA%B0%80%EC%9D%B4%EB%93%9C.pdf)
+2. [API 명세 정리](https://nebulous-fenugreek-dc4.notion.site/API-be9849106a3545d7a951227ae03a67eb?pvs=4)
 
+### API 관련 참고 사항
+1. 6번 API 사용 시 Response로 poster 프로퍼티로 포스터 URL을 받아오게 되는데, 이때 앞에 'https://www.kopis.or.kr/'을 붙여주어야 한다.
