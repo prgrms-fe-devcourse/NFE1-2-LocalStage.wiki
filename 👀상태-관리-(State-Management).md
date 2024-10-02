@@ -10,33 +10,35 @@
 
 1. **스토어 생성하기**:
     - **`create`** 함수를 이용해 스토어를 생성합니다.
+
     - 스토어 내부에는 상태와 상태를 변경하는 함수를 정의합니다.
 
-```jsx
-import { create } from 'zustand'
+    ```jsx
+    import { create } from 'zustand'
 
-const useStore = create((set) => ({
-  bears: 0,
-  increasePopulation: () => set((state) => ({ bears: state.bears + 1 })),
-  removeAllBears: () => set({ bears: 0 }),
-}))
-```
+    const useStore = create((set) => ({
+      bears: 0,
+      increasePopulation: () => set((state) => ({ bears: state.bears + 1 })),
+      removeAllBears: () => set({ bears: 0 }),
+    }))
+    ```
 
 1. **컴포넌트에서 스토어 사용하기**:
     - 생성한 스토어를 훅처럼 사용하여 상태와 함수를 가져옵니다.
+
     - 상태를 구독하는 컴포넌트는 해당 상태가 변경될 때마다 자동으로 리렌더링 됩니다.
 
-```jsx
-function BearCounter() {
-  const bears = useStore((state) => state.bears)
-  return <h1>{bears} around here ...</h1>  
-}
+    ```jsx
+    function BearCounter() {
+      const bears = useStore((state) => state.bears)
+      return <h1>{bears} around here ...</h1>  
+    }
 
-function Controls() {
-  const increasePopulation = useStore((state) => state.increasePopulation)
-  return <button onClick={increasePopulation}>one up</button>
-}
-```
+    function Controls() {
+      const increasePopulation = useStore((state) => state.increasePopulation)
+      return <button onClick={increasePopulation}>one up</button>
+    }
+    ```
 
 이처럼 Zustand는 Redux의 복잡성을 개선하면서도 Flux 아키텍처의 장점을 가지고 있어, 간단하고 효율적인 전역 상태 관리가 가능한 라이브러리입니다. React 프로젝트에서 Zustand를 사용한다면 쉽고 직관적으로 상태를 관리할 수 있을 것입니다.
 
